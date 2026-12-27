@@ -143,4 +143,4 @@ https://github.com/kumaraswamy5364/finbase-customer-support-assistant
 
 ## Author
 
-FinBase – AI-Powered FinTech Customer Support Assistant
+K Kumaraswamy
